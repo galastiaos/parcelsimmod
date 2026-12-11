@@ -1,0 +1,3 @@
+[submodule "Plugins/Reflection"]
+	path = Plugins/Reflection
+	url = https://github.com/JsonAsAsset/Reflection.git
