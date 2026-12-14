@@ -10,25 +10,25 @@ Saved/
 *.sdf
 *.sln
 *.suo
-
+*.lnk
 # IDE & Project Files
 *.xcodeproj
 *.xcworkspace
 
 # Custom Project Paths & Generated Assets
-ParcelSimulator/ExtractedGameAssets/
+#ParcelSimulator/ExtractedGameAssets/
 
-ParcelSimulator/Organizer/BPMod/*.ushaderbytecode
-ParcelSimulator/Organizer/BPMod/ShaderAssetInfo*.json
-ParcelSimulator/Organizer/BPMod/ShaderTypeInfo*.stinfo
+#ParcelSimulator/Organizer/BPMod/*.ushaderbytecode
+#ParcelSimulator/Organizer/BPMod/ShaderAssetInfo*.json
+#ParcelSimulator/Organizer/BPMod/ShaderTypeInfo*.stinfo
 
 
-ParcelSimulator/*.usmap
-ParcelSimulator/Organizer/Releases/
-ParcelSimulator/Organizer/*.ucas
-ParcelSimulator/Organizer/*.utoc
-ParcelSimulator/Organizer/*.pak
-ParcelSimulator/Organizer/*.dll
-ParcelSimulator/*.lnk
-ParcelSimulator/Known Good paks/
-ParcelSimulator/Organizer/good redundant/
+#ParcelSimulator/*.usmap
+#ParcelSimulator/Organizer/Releases/
+#ParcelSimulator/Organizer/*.ucas
+#ParcelSimulator/Organizer/*.utoc
+#ParcelSimulator/Organizer/*.pak
+#ParcelSimulator/Organizer/*.dll
+#ParcelSimulator/*.lnk
+#ParcelSimulator/Known Good paks/
+#arcelSimulator/Organizer/good redundant/
