@@ -1,2 +1,0 @@
-parcel/Content/Core/Blueprints/Actors/ChecklistPrinter/BP_ChecklistPrinter.uasset
-TryPrintInspectionSticker(bool Approve?)
